@@ -50,6 +50,13 @@ export class SeederService implements OnApplicationBootstrap {
     { name: 'permissions.update', description: 'Update permission details' },
     { name: 'permissions.delete', description: 'Delete permissions' },
 
+    // Notes permissions
+    { name: 'menu.notes', description: 'View notes in sidebar' },
+    { name: 'notes.create', description: 'Create notes' },
+    { name: 'notes.read', description: 'Read notes' },
+    { name: 'notes.update', description: 'Update notes' },
+    { name: 'notes.delete', description: 'Delete notes' },
+
     // Media permissions
     { name: 'media.create', description: 'Upload media files' },
     { name: 'media.read', description: 'Read media files' },
