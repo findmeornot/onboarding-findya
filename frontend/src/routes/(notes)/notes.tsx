@@ -74,7 +74,7 @@ function NotesPage() {
       {isLoading ? (
         <NoteGridSkeleton count={8} />
       ) : hasNotes ? (
-        <div className="flex flex-col">
+        <>
           <NoteGrid
             notes={notes}
             onView={onView}
@@ -83,7 +83,7 @@ function NotesPage() {
           />
           
           {meta && meta.last_page > 1 && (
-            <div className="flex justify-center pb-8">
+            <div className="flex justify-center pt-8 pb-4">
               <Pagination
                 isCompact
                 showControls
@@ -96,7 +96,7 @@ function NotesPage() {
               />
             </div>
           )}
-        </div>
+        </>
       ) : (
         <EmptyState
           type={isSearching ? 'no-results' : 'empty'}
