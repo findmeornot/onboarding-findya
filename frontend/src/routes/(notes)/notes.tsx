@@ -34,7 +34,7 @@ function NotesPage() {
   const isSearching = !!search
 
   return (
-    <div className="flex flex-col gap-6 p-4 md:p-8 max-w-7xl mx-auto w-full">
+    <div className="flex flex-col gap-4 p-4 md:p-8 max-w-7xl mx-auto w-full">
       {/* Header Section */}
       <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
         <div className="flex flex-col gap-1">

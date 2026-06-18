@@ -24,9 +24,9 @@ export function NoteCard({ note, onEdit, onDelete, onView }: NoteCardProps) {
       <Card
         isPressable
         onPress={() => onView(note)}
-        className="h-full border-none bg-white dark:bg-content1 shadow-sm hover:shadow-md transition-shadow group"
+        className="h-full min-h-[160px] border-none bg-white dark:bg-content1 shadow-sm hover:shadow-md transition-shadow group"
       >
-        <CardHeader className="flex justify-between items-start pb-2">
+        <CardHeader className="flex justify-between items-start pb-1">
           <div className="flex flex-col gap-1">
             <h3 className="font-semibold text-lg text-default-800 line-clamp-1 group-hover:text-primary transition-colors">
               {note.title}
