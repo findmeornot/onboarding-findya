@@ -74,7 +74,7 @@ function NotesPage() {
       {isLoading ? (
         <NoteGridSkeleton count={8} />
       ) : hasNotes ? (
-        <div className="flex flex-col gap-8">
+        <div className="flex flex-col">
           <NoteGrid
             notes={notes}
             onView={onView}
