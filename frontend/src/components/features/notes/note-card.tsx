@@ -24,16 +24,16 @@ export function NoteCard({ note, onEdit, onDelete, onView }: NoteCardProps) {
       <Card
         isPressable
         onPress={() => onView(note)}
-        className="h-full min-h-[160px] border-none bg-white dark:bg-content1 shadow-sm hover:shadow-md transition-shadow group"
+        className="border-none bg-white dark:bg-content1 shadow-sm hover:shadow-md transition-shadow group"
       >
-        <CardHeader className="flex justify-between items-start pb-1">
-          <div className="flex flex-col gap-1">
-            <h3 className="font-semibold text-lg text-default-800 line-clamp-1 group-hover:text-primary transition-colors">
+        <CardHeader className="flex justify-between items-start pb-1 pt-3 px-3">
+          <div className="flex flex-col gap-0">
+            <h3 className="font-bold text-base text-default-800 line-clamp-1 group-hover:text-primary transition-colors">
               {note.title}
             </h3>
-            <div className="flex items-center gap-2 text-default-400">
-              <Calendar size={12} />
-              <span className="text-xs">{format(new Date(note.createdAt), 'MMM dd, yyyy')}</span>
+            <div className="flex items-center gap-1.5 text-default-400">
+              <Calendar size={10} />
+              <span className="text-[10px]">{format(new Date(note.createdAt), 'MMM dd, yyyy')}</span>
             </div>
           </div>
           
@@ -44,10 +44,10 @@ export function NoteCard({ note, onEdit, onDelete, onView }: NoteCardProps) {
                 variant="light"
                 radius="full"
                 size="sm"
-                className="text-default-400"
+                className="text-default-400 h-8 w-8"
                 onClick={(e) => e.stopPropagation()}
               >
-                <MoreVertical size={16} />
+                <MoreVertical size={14} />
               </Button>
             </DropdownTrigger>
             <DropdownMenu aria-label="Note actions">
@@ -71,17 +71,17 @@ export function NoteCard({ note, onEdit, onDelete, onView }: NoteCardProps) {
           </Dropdown>
         </CardHeader>
         
-        <CardBody className="py-2">
-          <p className="text-default-500 text-sm line-clamp-4 leading-relaxed whitespace-pre-wrap">
+        <CardBody className="py-1 px-3">
+          <p className="text-default-500 text-xs line-clamp-3 leading-snug whitespace-pre-wrap">
             {note.content || <span className="italic text-default-300">No content provided</span>}
           </p>
         </CardBody>
         
-        <CardFooter className="pt-4 border-t border-default-50 flex justify-between items-center">
+        <CardFooter className="pt-2 pb-3 px-3 border-t border-default-50 flex justify-between items-center">
            <div className="flex items-center gap-1.5 text-default-400">
-            <Clock size={12} />
-            <span className="text-[10px] font-medium uppercase tracking-wider">
-              Updated {format(new Date(note.updatedAt), 'HH:mm')}
+            <Clock size={10} />
+            <span className="text-[9px] font-medium uppercase tracking-wider">
+              {format(new Date(note.updatedAt), 'HH:mm')}
             </span>
           </div>
           
