@@ -25,6 +25,7 @@ dashboard — ready to clone and extend.
 | **Rate Limiting** | Global IP throttler (100 req/min); tighter limits on auth/upload endpoints |
 | **Env Validation** | All env vars validated at startup via Zod — fails fast with a field-by-field error |
 | **Health Check** | `GET /api/health` — DB ping + heap memory via `@nestjs/terminus` |
+| **Notes** | Simple CRUD feature (title + content) with soft-delete, pagination, and RBAC |
 | **Dashboard / DataTable / PWA** | Recharts dashboard, generic sortable/searchable/paginated table with Excel export, full PWA support |
 
 ---
@@ -107,6 +108,7 @@ development. Full environment-variable tables are in
 | [INTEGRATIONS.md](./backend/docs/INTEGRATIONS.md) | Work the external edges: S3, Mailgun, cache, health checks. |
 | [ADDING_FEATURES.md](./backend/docs/ADDING_FEATURES.md) | Build a new CRUD feature end-to-end (copy-paste skeletons). |
 | [AI_AGENT_GUIDE.md](./backend/docs/AI_AGENT_GUIDE.md) | Conventions, do/don't, and a safe-change checklist for agents. |
+| [FEATURES.md](./backend/docs/FEATURES.md) | Details on custom features implemented (e.g., Notes). |
 
 ### Frontend — [`frontend/docs/`](./frontend/docs)
 

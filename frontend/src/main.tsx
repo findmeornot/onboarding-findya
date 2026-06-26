@@ -1,7 +1,7 @@
 import { StrictMode } from 'react'
 import ReactDOM from 'react-dom/client'
 import { RouterProvider, createRouter } from '@tanstack/react-router'
-import { HeroUIProvider } from '@heroui/react'
+import { HeroUIProvider, ToastProvider } from '@heroui/react'
 import { GoogleOAuthProvider } from '@react-oauth/google'
 
 import * as TanStackQueryProvider from './integrations/tanstack-query/root-provider.tsx'
@@ -52,6 +52,7 @@ if (rootElement && !rootElement.innerHTML) {
   const app = (
     <TanStackQueryProvider.Provider {...TanStackQueryProviderContext}>
       <HeroUIProvider>
+        <ToastProvider />
         <ConfirmationRoot />
         <RouterProvider router={router} />
       </HeroUIProvider>
